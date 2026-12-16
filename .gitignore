@@ -1,0 +1,23 @@
+# Data & local database outputs
+data/
+*.db
+*.sqlite
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Environments & OS
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db

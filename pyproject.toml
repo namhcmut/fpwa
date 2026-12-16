@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecommerce-lakehouse"
+version = "0.1.0"
+description = "Modern Local Data Lakehouse (Medallion Architecture) built with Antigravity Multi-Agent workflows"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2.0",
+    "pyarrow>=16.0.0",
+    "pydantic>=2.7.0",
+    "click>=8.1.0",
+    "streamlit>=1.35.0",
+    "plotly>=5.20.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
