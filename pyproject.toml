@@ -17,6 +17,12 @@ dependencies = [
     "plotly>=5.20.0",
 ]
 
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "PyYAML>=6.0.0",
+]
+
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
